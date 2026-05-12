@@ -14,7 +14,8 @@ We connect capital, infrastructure, and projects to develop scalable solutions a
 - **Web Directory OS** – Web directory and discovery platform
 
 ## Repositories
-- `web-directory-os` – Web directory and discovery platform
+- `condo` – Web directory and discovery platform
+- `exit-sim` – Exit and hype score calculator for early-stage startups
 
 ## Relationship
 Primary site: https://urbantech.ventures/  
