@@ -11,9 +11,6 @@ We connect capital, infrastructure, and projects to develop scalable solutions a
 - Data platforms for the built environment
 
 ## Projects
-- **Web Directory OS** – Web directory and discovery platform
-
-## Repositories
 - `condo` – Web directory and discovery platform
 - `exit-sim` – Exit and hype score calculator for early-stage startups
 
